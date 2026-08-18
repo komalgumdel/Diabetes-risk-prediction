@@ -37,6 +37,13 @@ def home():
         "message": "Diabetes Risk Prediction API is running!"
     }
 
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy",
+        "message": "Diabetes Risk Prediction API is running"
+    }
+
 
 @app.post("/predict")
 def predict(data: PatientData):
