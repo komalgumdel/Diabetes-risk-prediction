@@ -9,7 +9,7 @@ function Home() {
         <div className="home-hero-content">
 
           <div className="eyebrow">
-            AI-POWERED DIABETES SCREENING
+            GLUCOSE-POWERED DIABETES SCREENING
           </div>
 
           <h1>
@@ -76,7 +76,7 @@ function Home() {
 
             <div className="ai-main">
               <div className="ai-circle">
-                <span>AI</span>
+                <span>🩺</span>
               </div>
             </div>
 
@@ -144,7 +144,7 @@ function Home() {
             </div>
 
             <div className="step-icon">
-              AI
+              🩺
             </div>
 
             <h3>

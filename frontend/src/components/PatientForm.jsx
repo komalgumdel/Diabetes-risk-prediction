@@ -8,6 +8,14 @@ const initialForm = {
   insulin: "",
 };
 
+const REQUIRED_FIELDS = [
+  "glucose",
+  "blood_pressure",
+  "bmi",
+  "age",
+  "insulin",
+];
+
 const limits = {
   glucose: {
     min: 1,
@@ -63,7 +71,7 @@ function PatientForm({ onPredict, loading, onReset }) {
        ========================= */
 
     const missingField = Object.entries(form).find(
-      ([, value]) => value.trim() === ""
+      ([key, value]) => REQUIRED_FIELDS.includes(key) && value.trim() === ""
     );
 
     if (missingField) {
@@ -119,18 +127,11 @@ function PatientForm({ onPredict, loading, onReset }) {
     try {
 
       await onPredict({
-
         glucose: Number(form.glucose),
-
-        blood_pressure:
-          Number(form.blood_pressure),
-
+        blood_pressure: Number(form.blood_pressure),
         bmi: Number(form.bmi),
-
         age: Number(form.age),
-
         insulin: Number(form.insulin),
-
       });
 
     } catch (error) {

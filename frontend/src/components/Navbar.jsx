@@ -24,6 +24,13 @@ function Navbar() {
         </NavLink>
 
         <NavLink
+          to="/history"
+          className={({ isActive }) => (isActive ? "active" : "")}
+        >
+          History
+        </NavLink>
+
+        <NavLink
           to="/about"
           className={({ isActive }) => (isActive ? "active" : "")}
         >
