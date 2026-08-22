@@ -9,7 +9,7 @@ function Home() {
         <div className="home-hero-content">
 
           <div className="eyebrow">
-            GLUCOSE-POWERED DIABETES SCREENING
+            AI-POWERED DIABETES SCREENING
           </div>
 
           <h1>
@@ -18,9 +18,9 @@ function Home() {
           </h1>
 
           <p className="hero-description">
-            GlucoSense uses a trained machine-learning
-            model to estimate diabetes risk from a small set
-            of health measurements.
+            GlucoSense uses AI to estimate diabetes risk
+            from a small set of health measurements, powered
+            by a trained machine-learning model.
           </p>
 
           <div className="hero-actions">
